@@ -1,0 +1,8 @@
+C:\Users\Gustavo\source\repos\TestandoConhecimentoGustavo\TestandoConhecimentoGustavo\bin\Debug\TestandoConhecimentoGustavo.exe.config
+C:\Users\Gustavo\source\repos\TestandoConhecimentoGustavo\TestandoConhecimentoGustavo\bin\Debug\TestandoConhecimentoGustavo.exe
+C:\Users\Gustavo\source\repos\TestandoConhecimentoGustavo\TestandoConhecimentoGustavo\bin\Debug\TestandoConhecimentoGustavo.pdb
+C:\Users\Gustavo\source\repos\TestandoConhecimentoGustavo\TestandoConhecimentoGustavo\obj\Debug\TestandoConhecimentoGustavo.csproj.AssemblyReference.cache
+C:\Users\Gustavo\source\repos\TestandoConhecimentoGustavo\TestandoConhecimentoGustavo\obj\Debug\TestandoConhecimentoGustavo.csproj.CoreCompileInputs.cache
+C:\Users\Gustavo\source\repos\TestandoConhecimentoGustavo\TestandoConhecimentoGustavo\obj\Debug\TestandoConhecimentoGustavo.exe
+C:\Users\Gustavo\source\repos\TestandoConhecimentoGustavo\TestandoConhecimentoGustavo\obj\Debug\TestandoConhecimentoGustavo.pdb
+C:\Users\Gustavo\source\repos\TestandoConhecimentoGustavo\TestandoConhecimentoGustavo\obj\Debug\TestandoConhecimentoGustavo.exe.config
